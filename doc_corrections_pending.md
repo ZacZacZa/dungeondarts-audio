@@ -74,7 +74,8 @@ the source-file changes below need sheet updates:
 
 | Monster | Role | Old source | New source |
 |---------|------|-----------|------------|
-| Dragon Lord | attack | `Golem attack.ogg` (was `m_dragonlord_atk`) | 3 timed swings: `Minifantasy_Dungeon_SFX/07_human_atk_sword_3.wav` (attacks 1+3), `07_human_atk_sword_1.wav` (attack 2) |
+| Dragon Lord | attack | `Golem attack.ogg` (was `m_dragonlord_atk`) | 3 timed sounds per attack: `07_human_atk_sword_3.wav` (attacks 1+3), `punch90_ogg/ambience/fire_firewall_erupt_02.ogg` (attack 2) |
+| Archer | attack | `Bow Attack 2.ogg` | `Free Fantasy SFX Pack/.../Bow Attacks Hits and Blocks/Bow Impact Hit 2.ogg` (NEW key `m_archer_bowhit`, Archer only; Centaur keeps the axe hit) |
 | Night Borne | attack | single sound | 2 sounds: current + `Minifantasy_Dungeon_SFX/07_human_atk_sword_1.wav` |
 | Cerberus | attack | single sound | 2 sounds: current + `Minifantasy_Dungeon_SFX/07_human_atk_sword_1.wav` |
 | King of Hell | death | single death sound | 2 sounds: `punch90_ogg/scifi/scifi_forcefield_zap_02.ogg` at 0ms, then the current death sound at +250ms |
@@ -83,5 +84,5 @@ the source-file changes below need sheet updates:
 | Archdemon | death | old source | `Classic Arcade SFX/Explosions/Explosion.wav` |
 | Dragon (W1) | attack | old source | `RPG_Essentials_Free/10_Battle_SFX/03_Claw_03.wav` |
 | Archer | attack | old source | `punch90_ogg/combat/combat_axe_hit_03.ogg` |
-| Cyclop | attack sound 2 | `body_hit_large_76.wav` (Deadly Kombat) | `punch90_ogg/moo/moo_beam_phasor_01.ogg` (same key `m_bodyhit_large`) |
+| Cyclop | attack | 1 sound per attack | Attack 2 only gets a 2nd sound: `punch90_ogg/moo/moo_beam_phasor_01.ogg` (`m_bodyhit_large`); attacks 1+3 single sound |
 | Demon Slime | death | old source | `Deadly Kombat Free version/fire_punch_finisher_06.wav` |
