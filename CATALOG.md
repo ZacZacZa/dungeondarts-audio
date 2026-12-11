@@ -183,14 +183,14 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 | Attack 2 (+250ms) | `m_archdemon_atk2` | 1.00 | anime_sword_shing_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Attack 3 | `m_archdemon_atk3` | 1.00 | 07_human_atk_sword_2.wav | Leohpaz — Minifantasy |
 | Hit | `m_archdemon_hit` | 1.00 | 21_orc_damage_1.wav | Leohpaz — Minifantasy |
-| Death | `m_archdemon_dead` | 1.00 | Explosion.wav | uncredited |
+| Death (+50ms) | `m_archdemon_dead` | 1.00 | Explosion.wav | uncredited |
 
 #### Dragon (Elite) — `Dragon2D`
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 (+900ms) | `m_dragon_atk` | 1.00 | 03_Claw_03.wav | Leohpaz — RPG Essentials |
-| Attack 2 (+650ms) | `m_dragon_atk` | 1.00 | 03_Claw_03.wav | Leohpaz — RPG Essentials |
+| Attack 1 (+800ms) | `m_dragon_atk` | 1.00 | 03_Claw_03.wav | Leohpaz — RPG Essentials |
+| Attack 2 (+550ms) | `m_dragon_atk` | 1.00 | 03_Claw_03.wav | Leohpaz — RPG Essentials |
 | Hit | `m_dragon_hit` | 1.00 | creature_basilisk_hurt_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_dragon_dead` | 1.00 | creature_kraken_death_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
@@ -228,7 +228,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 (+50ms) | `m_archer_atk` | 1.00 | combat_axe_hit_03.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 (+50ms) | `m_archer_bowhit` | 1.00 | Bow Impact Hit 2.ogg | TomMusic (tommusic.itch.io) |
 | Hit | `m_archer_hit` | 1.00 | voice_dwarf_male_hurt_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_disappear` | 1.00 | mom_death_animate_dead_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
@@ -330,12 +330,10 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 sound 1 | `m_cyclops_atk1` | 1.00 | creature_cyclops_attack_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Attack 1 sound 2 (+900ms) | `m_bodyhit_large` | 1.00 | moo_beam_phasor_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 | `m_cyclops_atk1` | 1.00 | creature_cyclops_attack_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Attack 2 sound 1 | `m_cyclops_atk2` | 1.00 | creature_cyclops_attack_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Attack 2 sound 2 (+850ms) | `m_bodyhit_large` | 1.00 | moo_beam_phasor_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Attack 3 sound 1 (+50ms) | `m_cyclops_atk2` | 1.00 | creature_cyclops_attack_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Attack 3 sound 2 (+900ms) | `m_bodyhit_large` | 1.00 | moo_beam_phasor_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 3 (+50ms) | `m_cyclops_atk2` | 1.00 | creature_cyclops_attack_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Hit | `m_cyclops_hit` | 1.00 | creature_cyclops_hurt_05.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_cyclops_dead` | 1.00 | creature_giant_death_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
@@ -364,16 +362,16 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 sound 1 (+100ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
-| Attack 1 sound 2 (+500ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
-| Attack 1 sound 3 (+900ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
-| Attack 2 sound 1 (+100ms) | `m_sword_1` | 1.00 | 07_human_atk_sword_1.wav | Leohpaz — Minifantasy |
-| Attack 2 sound 2 (+500ms) | `m_sword_1` | 1.00 | 07_human_atk_sword_1.wav | Leohpaz — Minifantasy |
-| Attack 2 sound 3 (+900ms) | `m_sword_1` | 1.00 | 07_human_atk_sword_1.wav | Leohpaz — Minifantasy |
-| Attack 3 sound 1 (+100ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
+| Attack 1 sound 1 (+350ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
+| Attack 1 sound 2 (+650ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
+| Attack 1 sound 3 (+1050ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
+| Attack 2 sound 1 (+250ms) | `m_dragonlord_fire` | 1.00 | fire_firewall_erupt_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 2 sound 2 (+500ms) | `m_dragonlord_fire` | 1.00 | fire_firewall_erupt_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 2 sound 3 (+900ms) | `m_dragonlord_fire` | 1.00 | fire_firewall_erupt_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 3 sound 1 (+350ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
 | Attack 3 sound 2 (+500ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
 | Attack 3 sound 3 (+900ms) | `m_sword_3` | 1.00 | 07_human_atk_sword_3.wav | Leohpaz — Minifantasy |
-| Hit (+200ms) | `m_dragonlord_hit` | 1.00 | creature_demon_hurt_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Hit (+-100ms) | `m_dragonlord_hit` | 1.00 | creature_demon_hurt_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death (+500ms) | `m_dragonlord_dead` | 1.00 | creature_minotaur_death_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
 ### World 3 — The Desert Canyon
@@ -436,7 +434,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 | Attack 3 (+950ms) | `m_mimic_atk` | 1.00 | combat_punch_heavy_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Hit | `m_mimic_hit` | 1.00 | creature_elem_water_hurt_05.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_mimic_dead` | 1.00 | creature_golem_death_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Intro (startAnim) | `chest_open` | 0.70 | Chest Open 2.wav | TomMusic (tommusic.itch.io) |
+| Intro (startAnim) (+1400ms) | `chest_open` | 0.70 | Chest Open 2.wav | TomMusic (tommusic.itch.io) |
 
 #### Skeleton Guard (Normal) — `SkeletonMage`
 
@@ -481,7 +479,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 |---|---|---|---|---|
 | Attack 1 (+50ms) | `m_demonslime_atk` | 1.00 | liq_acid_burn_03.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Hit | `m_demonslime_hit` | 1.00 | creature_giant_hurt_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Death | `m_demonslime_dead` | 1.00 | fire_punch_finisher_06.wav | Daniel SoundsGood — Deadly Kombat |
+| Death (+-100ms) | `m_demonslime_dead` | 1.00 | fire_punch_finisher_06.wav | Daniel SoundsGood — Deadly Kombat |
 
 #### Fire Knight (Elite) — `Fire_Knight_Male`
 
@@ -571,8 +569,12 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 sound 1 | `m_nightborne_atk` | 1.00 | magic_electricity_arc_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Attack 1 sound 2 (+600ms) | `m_sword_1` | 1.00 | 07_human_atk_sword_1.wav | Leohpaz — Minifantasy |
+| Attack 1 sound 1 (+400ms) | `m_nightborne_atk` | 1.00 | magic_electricity_arc_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 sound 2 (+900ms) | `m_sword_1` | 1.00 | 07_human_atk_sword_1.wav | Leohpaz — Minifantasy |
+| Attack 2 sound 1 (+400ms) | `m_nightborne_atk` | 1.00 | magic_electricity_arc_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 2 sound 2 (+900ms) | `m_sword_1` | 1.00 | 07_human_atk_sword_1.wav | Leohpaz — Minifantasy |
+| Attack 3 sound 1 (+400ms) | `m_nightborne_atk` | 1.00 | magic_electricity_arc_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 3 sound 2 (+900ms) | `m_sword_1` | 1.00 | 07_human_atk_sword_1.wav | Leohpaz — Minifantasy |
 | Hit (+-100ms) | `m_nightborne_hit` | 1.00 | mom_death_animate_dead_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death (+350ms) | `m_nightborne_dead` | 1.00 | Explosion_6.wav | uncredited |
 
@@ -610,7 +612,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 | Attack 2 (+-100ms) | `m_sorcerer_atk2` | 1.00 | magic_fireball_cast_05.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Hit (+-200ms) | `m_sorcerer_hit` | 1.00 | creature_efreet_hurt_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_disappear` | 1.00 | mom_death_animate_dead_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Intro (startAnim) | `m_sorcerer_appear` | 1.00 | magic_summon_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Intro (startAnim) (+-50ms) | `m_sorcerer_appear` | 1.00 | magic_summon_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
 #### Archangel Queen (Elite) — `Archangel_Female`
 
@@ -627,8 +629,8 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 sound 1 (+500ms) | `m_cerberus_atk` | 1.00 | creature_chimera_attack_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Attack 1 sound 2 (+900ms) | `m_sword_1` | 1.00 | 07_human_atk_sword_1.wav | Leohpaz — Minifantasy |
+| Attack 1 sound 1 (+-200ms) | `m_cerberus_atk` | 1.00 | creature_chimera_attack_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 sound 2 (+950ms) | `m_sword_1` | 1.00 | 07_human_atk_sword_1.wav | Leohpaz — Minifantasy |
 | Hit | `m_hugeknight_hit` | 1.00 | creature_elem_earth_hurt_05.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_cerberus_dead` | 1.00 | creature_hellhound_death_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
@@ -668,10 +670,10 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 | Attack 1 (+550ms) | `m_koh_atk1` | 1.00 | creature_golem_attack_05.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Attack 2 (+450ms) | `m_koh_atk2` | 1.00 | creature_golem_attack_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Attack 3 (+450ms) | `m_koh_atk3` | 1.00 | mom_sorcery_storm_giant_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Attack 4 sound 1 | `m_koh_zap` | 1.00 | scifi_forcefield_zap_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Attack 4 sound 2 (+450ms) | `m_koh_atk4` | 1.00 | moo_beam_stellar_converter_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 4 (+450ms) | `m_koh_atk4` | 1.00 | moo_beam_stellar_converter_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Hit (+-350ms) | `m_koh_hit` | 1.00 | creature_golem_hurt_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Death (+250ms) | `m_koh_dead` | 1.00 | creature_elem_earth_hurt_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Death (+-100ms) | `m_koh_zap` | 1.00 | scifi_forcefield_zap_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Death (+450ms) | `m_koh_dead` | 1.00 | creature_elem_earth_hurt_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Special (+-150ms) | `m_koh_special` | 1.00 | magic_portal_open_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
 ## Tile triggers

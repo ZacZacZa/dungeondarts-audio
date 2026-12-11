@@ -194,6 +194,8 @@ m_cerberus_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch
 m_frostguardian_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/OGG Files/SFX/Spells/Ice Barrage 2.ogg
 m_frostguardian_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_demon_hurt_03.ogg
 m_frostguardian_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_death_black_wind_01.ogg
+m_dragonlord_fire	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/ambience/fire_firewall_erupt_02.ogg
+m_archer_bowhit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/OGG Files/SFX/Attacks/Bow Attacks Hits and Blocks/Bow Impact Hit 2.ogg
 m_headlesshorseman_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Deadly Kombat Free version/blade_hit_07.wav
 m_headlesshorseman_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_death_cruel_unminding_01.ogg
 # WORLD 5: KING OF HELL
