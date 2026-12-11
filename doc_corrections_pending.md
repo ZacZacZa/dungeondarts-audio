@@ -77,7 +77,7 @@ the source-file changes below need sheet updates:
 | Dragon Lord | attack | `Golem attack.ogg` (was `m_dragonlord_atk`) | 3 timed swings: `Minifantasy_Dungeon_SFX/07_human_atk_sword_3.wav` (attacks 1+3), `07_human_atk_sword_1.wav` (attack 2) |
 | Night Borne | attack | single sound | 2 sounds: current + `Minifantasy_Dungeon_SFX/07_human_atk_sword_1.wav` |
 | Cerberus | attack | single sound | 2 sounds: current + `Minifantasy_Dungeon_SFX/07_human_atk_sword_1.wav` |
-| King of Hell | attack 4 (laser) | beam only | 2 sounds: `punch90_ogg/scifi/scifi_forcefield_zap_02.ogg` then the beam |
+| King of Hell | death | single death sound | 2 sounds: `punch90_ogg/scifi/scifi_forcefield_zap_02.ogg` at 0ms, then the current death sound at +250ms |
 | Mimic | intro (opening) | none | `chest_open` (TomMusic Chest Open 2 — same as loot chest) |
 | Sorcerer | intro (appear) | none | `punch90_ogg/magic/magic_summon_01.ogg` (NEW key `m_sorcerer_appear`) |
 | Archdemon | death | old source | `Classic Arcade SFX/Explosions/Explosion.wav` |
