@@ -28,7 +28,7 @@ Levels shown in the tables are the per-sound / per-track values; anything not li
 | `campfire` | Campfire scene | 0.25 | Forest Night.mp3 | Bit By Bit |
 | `merchant` | Merchant shop | 0.80 | Peaceful Village.mp3 | Bit By Bit |
 | `curse` | Curse statue | 0.60 | Curse Level.mp3 | Bit By Bit |
-| `victory` | World victory | 0.80 | Success.wav | Bit By Bit |
+| `victory` | World victory | 0.65 | Success.wav | Bit By Bit |
 | `game_over` | Game over / defeat name entry | 0.80 | Game over.mp3 | Bit By Bit |
 | `credits` | End credits | 0.80 | End Credit.wav | Bit By Bit |
 
@@ -104,6 +104,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 |---|---|---|---|---|
 | Attack 1 | `h_assassin_3` | 1.00 | Sword Attack 3.ogg | TomMusic (tommusic.itch.io) |
 | Attack 2 | `m_lizardman_atk2` | 1.00 | kaiju_tail_swipe_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Hit | `m_vikingq_hit` | 1.00 | face_hit_small_01.wav | Daniel SoundsGood — Deadly Kombat |
 | Death | `m_lizardman_dead` | 1.00 | creature_snake_death_03.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
 #### Hound (Normal) — `hound`
@@ -166,6 +167,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 |---|---|---|---|---|
 | Attack 1 | `m_skeletonsoldier_atk1` | 1.00 | 17_orc_atk_sword_1.wav | Leohpaz — Minifantasy |
 | Attack 2 | `m_skeletonsoldier_atk2` | 1.00 | Sword Attack 1.ogg | TomMusic (tommusic.itch.io) |
+| Hit | `m_vikingq_hit` | 1.00 | face_hit_small_01.wav | Daniel SoundsGood — Deadly Kombat |
 | Death | `m_skeletonsoldier_dead` | 1.00 | creature_chimera_death_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
 #### Archdemon (Elite) — `Archdemon_Male`
@@ -298,8 +300,8 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 | `m_satyr_atk` | 1.00 | combat_spear_hit_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Hit | `m_satyr_hit` | 1.00 | Bow Attack 2.wav | TomMusic (tommusic.itch.io) |
+| Attack 1 | `m_satyr_atk` | 1.00 | Bow Attack 2.wav | TomMusic (tommusic.itch.io) |
+| Hit | `m_satyr_hit` | 1.00 | combat_spear_hit_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_satyr_dead` | 1.00 | creature_djinn_death_05.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
 #### Archangel (Elite) — `Archangel_Male`
@@ -376,6 +378,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 |---|---|---|---|---|
 | Idle loop | `m_flyingeye_idle` | 0.13 | creature_phoenix_wing_03.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Attack 1 | `m_gargoyle_atk1` | 1.00 | creature_dragon_wing_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Hit | `m_vikingq_hit` | 1.00 | face_hit_small_01.wav | Daniel SoundsGood — Deadly Kombat |
 | Death | `m_disappear` | 1.00 | mom_death_animate_dead_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
 #### Harpy (Normal) — `Harpy`
@@ -649,7 +652,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 | Merchant: not enough gold | `ui_cancel` | 1.00 | ui_cancel_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Curse statue: Success clicked | `curse_success` | 1.00 | ui_extra_life_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Curse statue: Failed clicked | `curse_fail` | 1.00 | ui_menu_close_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Chest opening | `chest_open` | 1.00 | Chest Open 2.wav | TomMusic (tommusic.itch.io) |
+| Chest opening | `chest_open` | 0.70 | Chest Open 2.wav | TomMusic (tommusic.itch.io) |
 | Enemy defeated chime | `defeat` | 1.00 | win-8.wav | mOsh — 8-bit SFX Library |
 | Hero takes a hit (all characters) | `hero_hit` | 1.00 | 21_orc_damage_3.wav | Leohpaz — Minifantasy |
 | Hero death (all characters) | `hero_dead` | 1.00 | lose-9.wav | mOsh — 8-bit SFX Library |

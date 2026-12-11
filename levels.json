@@ -19,7 +19,7 @@
     "campfire": 0.25,
     "merchant": 0.8,
     "curse": 0.6,
-    "victory": 0.8,
+    "victory": 0.65,
     "game_over": 0.8,
     "credits": 0.8
   },
@@ -39,6 +39,7 @@
     "m_archangelq_idle": 0.22,
     "thunder_1": 0.9,
     "thunder_2": 0.9,
-    "thunder_3": 0.9
+    "thunder_3": 0.9,
+    "chest_open": 0.7
   }
 }
