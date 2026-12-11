@@ -105,8 +105,8 @@ m_gryphon_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch9
 m_poisonskull_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/magic/magic_poison_impact_04.ogg
 m_poisonskull_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_imp_hurt_01.ogg
 m_poisonskull_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_djinn_death_02.ogg
-m_satyr_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/combat/combat_spear_hit_01.ogg
-m_satyr_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/WAV Files/SFX/Attacks/Bow Attacks Hits and Blocks/Bow Attack 2.wav
+m_satyr_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/WAV Files/SFX/Attacks/Bow Attacks Hits and Blocks/Bow Attack 2.wav
+m_satyr_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/combat/combat_spear_hit_01.ogg
 m_satyr_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_djinn_death_05.ogg
 m_cyclops_atk1	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_cyclops_attack_04.ogg
 m_cyclops_atk2	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_cyclops_attack_01.ogg
@@ -197,7 +197,7 @@ m_koh_atk1	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_og
 m_koh_atk2	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_golem_attack_02.ogg
 m_koh_atk3	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_sorcery_storm_giant_01.ogg
 m_koh_atk4	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/moo/moo_beam_stellar_converter_01.ogg
-m_koh_special	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_demon_hurt_04.ogg
+m_koh_special	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/magic/magic_portal_open_04.ogg
 m_koh_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_golem_hurt_02.ogg
 m_koh_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_elem_earth_hurt_01.ogg
 ui_cancel	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/ui/ui_cancel_04.ogg
