@@ -41,7 +41,7 @@
     "thunder_2": 0.9,
     "thunder_3": 0.9,
     "chest_open": 0.7,
-    "defeat": 0.56,
-    "ui_click": 0.4
+    "defeat": 0.45,
+    "ui_click": 0.32
   }
 }
