@@ -70,7 +70,7 @@ m_skeletonsoldier_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effect
 m_hound_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/animals/animal_dog_bark_04.ogg
 m_hound_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/animals/animal_lion_hurt_03.ogg
 m_hound_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/animals/animal_wolf_hurt_04.ogg
-m_dragon_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/OGG Files/SFX/Spells/Firespray 1.ogg
+m_dragon_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/RPG_Essentials_Free/10_Battle_SFX/03_Claw_03.wav
 m_dragon_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_basilisk_hurt_01.ogg
 m_dragon_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_kraken_death_02.ogg
 m_jellyfish_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/scifi/scifi_energy_sword_swing_04.ogg
@@ -86,7 +86,7 @@ m_golem_roar	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_
 m_stonegolem_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/OGG Files/SFX/Footsteps/Stone/Stone Run 1.ogg
 m_stonegolem_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/OGG Files/SFX/Spells/Rock Wall 2.ogg
 # WORLD 2 MONSTERS
-m_archer_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/OGG Files/SFX/Attacks/Bow Attacks Hits and Blocks/Bow Attack 2.ogg
+m_archer_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/combat/combat_axe_hit_03.ogg
 m_archer_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/voices/voice_dwarf_male_hurt_04.ogg
 m_bandit_atk1	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/combat/combat_knife_throw_04.ogg
 m_bandit_atk2	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/scifi/scifi_energy_sword_clash_04.ogg
@@ -111,7 +111,9 @@ m_satyr_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fant
 m_satyr_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/combat/combat_spear_hit_01.ogg
 m_satyr_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_djinn_death_05.ogg
 m_cyclops_atk1	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_cyclops_attack_04.ogg
-m_bodyhit_large	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Deadly Kombat Free version/body_hit_large_76.wav
+m_bodyhit_large	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/moo/moo_beam_phasor_01.ogg
+m_sword_1	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Minifantasy_Dungeon_SFX/07_human_atk_sword_1.wav
+m_sword_3	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Minifantasy_Dungeon_SFX/07_human_atk_sword_3.wav
 m_cyclops_atk2	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_cyclops_attack_01.ogg
 m_cyclops_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_cyclops_hurt_05.ogg
 m_cyclops_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_giant_death_01.ogg
@@ -149,7 +151,7 @@ m_werewolf_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch9
 m_werewolf_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/animals/animal_wolf_aware_04.ogg
 m_demonslime_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/materials/liq_acid_burn_03.ogg
 m_demonslime_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_giant_hurt_01.ogg
-m_demonslime_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_giantbee_death_03.ogg
+m_demonslime_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Deadly Kombat Free version/fire_punch_finisher_06.wav
 m_flyingdemon_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/RPG_Essentials_Free/12_Player_Movement_SFX/52_Dive_02.wav
 m_flyingdemon_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_slime_death_03.ogg
 m_hugeknight_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/combat/combat_axe_hit_03.ogg
@@ -196,6 +198,8 @@ m_headlesshorseman_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effect
 m_headlesshorseman_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_death_cruel_unminding_01.ogg
 # WORLD 5: KING OF HELL
 m_koh_idle	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_golem_idle_loop_01.ogg
+m_sorcerer_appear	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/magic/magic_summon_01.ogg
+m_koh_zap	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/scifi/scifi_forcefield_zap_02.ogg
 m_koh_atk1	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_golem_attack_05.ogg
 m_koh_atk2	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_golem_attack_02.ogg
 m_koh_atk3	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_sorcery_storm_giant_01.ogg
@@ -227,7 +231,7 @@ m_archdemon_atk1	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punc
 m_archdemon_atk2	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/anime/anime_sword_shing_02.ogg
 m_archdemon_atk3	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Minifantasy_Dungeon_SFX/07_human_atk_sword_2.wav
 m_archdemon_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Minifantasy_Dungeon_SFX/21_orc_damage_1.wav
-m_archdemon_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_djinn_death_05.ogg
+m_archdemon_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Classic Arcade SFX/Explosions/Explosion.wav
 m_ninja_atk1	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Minifantasy_Dungeon_SFX/07_human_atk_sword_2.wav
 m_ninja_atk2	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Minifantasy_Dungeon_SFX/27_sword_miss_3.wav
 m_ninja_atk3	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/combat/combat_sword_flesh_05.ogg
