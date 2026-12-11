@@ -660,7 +660,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 |---|---|---|---|---|
 | World 1 fight ambience (sea rain) | `amb_w1` | 0.05 | Sea Rain.mp3 | uncredited |
 | World 2 fight ambience (forest) | `amb_w2` | 0.02 | 11_Crickets_3_loop.wav | Leohpaz — Minifantasy |
-| World 3 fight ambience (cave) | `amb_w3` | 0.05 | 14_Wind_loop.wav | Leohpaz — Minifantasy |
+| World 3 fight ambience (cave) | `amb_w3` | 0.04 | 14_Wind_loop.wav | Leohpaz — Minifantasy |
 | World 4 fight ambience (ice) | `amb_w4` | 0.04 | ambience_bed_blizzard_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | World 5 fight ambience (fire) | `amb_w5` | 0.20 | fire_inferno_loop_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Campfire crackle loop | `bonfire` | 0.07 | fire_bonfire_loop_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
