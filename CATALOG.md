@@ -696,12 +696,12 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Used for | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| All UI buttons + merchant purchases | `ui_click` | 0.80 | gun_aim_click_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| All UI buttons + merchant purchases | `ui_click` | 0.40 | gun_aim_click_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Merchant: not enough gold | `ui_cancel` | 1.00 | ui_cancel_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Curse statue: Success clicked | `curse_success` | 1.00 | ui_extra_life_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Curse statue: Failed clicked | `curse_fail` | 1.00 | ui_menu_close_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Chest opening | `chest_open` | 0.70 | Chest Open 2.wav | TomMusic (tommusic.itch.io) |
-| Enemy defeated chime | `defeat` | 0.70 | win-8.wav | mOsh — 8-bit SFX Library |
+| Enemy defeated chime | `defeat` | 0.56 | win-8.wav | mOsh — 8-bit SFX Library |
 | Hero takes a hit (all characters) | `hero_hit` | 1.00 | 21_orc_damage_3.wav | Leohpaz — Minifantasy |
 | Hero death (all characters) | `hero_dead` | 1.00 | lose-9.wav | mOsh — 8-bit SFX Library |
 
