@@ -81,6 +81,8 @@ m_medusa_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_
 m_medusa_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_hydra_death_02.ogg
 m_minotaur_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_griffin_hurt_02.ogg
 m_stonegolem_atk	sfx	/Users/zrenault/Documents/App Zac/DungeonDarts Game/Assets/Game used/FX/Golem attack.ogg
+m_golem_crack	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/materials/mat_stone_crack_04.ogg
+m_golem_roar	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_nature_stone_giant_01.ogg
 m_stonegolem_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/OGG Files/SFX/Footsteps/Stone/Stone Run 1.ogg
 m_stonegolem_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/OGG Files/SFX/Spells/Rock Wall 2.ogg
 # WORLD 2 MONSTERS
@@ -109,6 +111,7 @@ m_satyr_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fant
 m_satyr_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/combat/combat_spear_hit_01.ogg
 m_satyr_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_djinn_death_05.ogg
 m_cyclops_atk1	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_cyclops_attack_04.ogg
+m_bodyhit_large	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Deadly Kombat Free version/body_hit_large_76.wav
 m_cyclops_atk2	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_cyclops_attack_01.ogg
 m_cyclops_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_cyclops_hurt_05.ogg
 m_cyclops_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_giant_death_01.ogg
@@ -189,7 +192,7 @@ m_cerberus_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch
 m_frostguardian_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Free Fantasy SFX Pack By TomMusic/OGG Files/SFX/Spells/Ice Barrage 2.ogg
 m_frostguardian_hit	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_demon_hurt_03.ogg
 m_frostguardian_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_death_black_wind_01.ogg
-m_headlesshorseman_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_chaos_flame_strike_01.ogg
+m_headlesshorseman_atk	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Deadly Kombat Free version/blade_hit_07.wav
 m_headlesshorseman_dead	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_death_cruel_unminding_01.ogg
 # WORLD 5: KING OF HELL
 m_koh_idle	sfx	/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/creatures/creature_golem_idle_loop_01.ogg

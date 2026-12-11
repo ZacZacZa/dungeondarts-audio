@@ -210,7 +210,8 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 | `m_stonegolem_atk` | 1.00 | Golem attack.ogg | uncredited |
+| Attack 1 (sound 1, +0ms) | `m_golem_crack` | 1.00 | mat_stone_crack_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 (sound 2, +700ms) | `m_golem_roar` | 1.00 | mom_nature_stone_giant_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Hit | `m_stonegolem_hit` | 1.00 | Stone Run 1.ogg | TomMusic (tommusic.itch.io) |
 | Death | `m_stonegolem_dead` | 1.00 | Rock Wall 2.ogg | TomMusic (tommusic.itch.io) |
 
@@ -319,8 +320,10 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 | `m_cyclops_atk1` | 1.00 | creature_cyclops_attack_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Attack 2 | `m_cyclops_atk2` | 1.00 | creature_cyclops_attack_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 (sound 1, +0ms) | `m_cyclops_atk1` | 1.00 | creature_cyclops_attack_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 (sound 2, +600ms) | `m_bodyhit_large` | 1.00 | body_hit_large_76.wav | Daniel SoundsGood — Deadly Kombat |
+| Attack 2 (sound 1, +0ms) | `m_cyclops_atk2` | 1.00 | creature_cyclops_attack_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 2 (sound 2, +600ms) | `m_bodyhit_large` | 1.00 | body_hit_large_76.wav | Daniel SoundsGood — Deadly Kombat |
 | Hit | `m_cyclops_hit` | 1.00 | creature_cyclops_hurt_05.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_cyclops_dead` | 1.00 | creature_giant_death_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
@@ -611,7 +614,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 | `m_headlesshorseman_atk` | 1.00 | mom_chaos_flame_strike_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 | `m_headlesshorseman_atk` | 1.00 | blade_hit_07.wav | Daniel SoundsGood — Deadly Kombat |
 | Hit | `m_sorcerer_hit` | 1.00 | creature_efreet_hurt_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_headlesshorseman_dead` | 1.00 | mom_death_cruel_unminding_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
@@ -648,12 +651,12 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Used for | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| All UI buttons + merchant purchases | `ui_click` | 1.00 | gun_aim_click_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| All UI buttons + merchant purchases | `ui_click` | 0.80 | gun_aim_click_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Merchant: not enough gold | `ui_cancel` | 1.00 | ui_cancel_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Curse statue: Success clicked | `curse_success` | 1.00 | ui_extra_life_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Curse statue: Failed clicked | `curse_fail` | 1.00 | ui_menu_close_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Chest opening | `chest_open` | 0.70 | Chest Open 2.wav | TomMusic (tommusic.itch.io) |
-| Enemy defeated chime | `defeat` | 1.00 | win-8.wav | mOsh — 8-bit SFX Library |
+| Enemy defeated chime | `defeat` | 0.70 | win-8.wav | mOsh — 8-bit SFX Library |
 | Hero takes a hit (all characters) | `hero_hit` | 1.00 | 21_orc_damage_3.wav | Leohpaz — Minifantasy |
 | Hero death (all characters) | `hero_dead` | 1.00 | lose-9.wav | mOsh — 8-bit SFX Library |
 
