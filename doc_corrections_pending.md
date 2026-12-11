@@ -34,3 +34,32 @@ Insert after row 259 (the AbyssalKing idle row):
 Row 261 currently reads "SILENT ENEMIES - SOUNDS TO ASSIGN (added 2026-12-11)".
 All 64 sounds are now assigned and implemented. Update to:
 "SILENT ENEMIES - SOUNDS ASSIGNED & IMPLEMENTED (2026-12-11)"
+
+---
+
+# Session 15 additions (2026-12-11, later) — also pending
+
+## Golem (StoneGolem, W1 Boss) — attack is now TWO sounds
+| Sheet Row | Column | Monster | Role | Old value | Correct value |
+|-----------|--------|---------|------|-----------|---------------|
+| (W1 Boss section, Golem attack row) | Sound File | Golem | attack | `Golem attack.ogg` (FX folder) | Two sounds, timed: `/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/materials/mat_stone_crack_04.ogg` at 0ms, then `/Users/zrenault/Downloads/Sounds & Music/Sound Effects/punch90_ogg/mom_spells/mom_nature_stone_giant_01.ogg` at +700ms |
+
+## Cyclops (W2 Elite) — attack is now TWO sounds
+| Sheet Row | Column | Monster | Role | Old value | Correct value |
+|-----------|--------|---------|------|-----------|---------------|
+| (W2 Elite section, Cyclop attack rows) | Sound File | Cyclop | attack | `creature_cyclops_attack_04.ogg` / `_01.ogg` | Current sound at 0ms, then `/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Deadly Kombat Free version/body_hit_large_76.wav` at +600ms |
+
+## Headless Knight (HeadlessHorseman, W4 Boss) — attack sound replaced
+| Sheet Row | Column | Monster | Role | Old value | Correct value |
+|-----------|--------|---------|------|-----------|---------------|
+| (W4 Boss section, Headless Knight attack row) | Sound File | Headless Knight | attack | `mom_chaos_flame_strike_01.ogg` | `/Users/zrenault/Downloads/Sounds & Music/Sound Effects/Deadly Kombat Free version/blade_hit_07.wav` |
+
+## King of Hell (AbyssalKing, W5 Final Boss) — attack sound timing
+Attack sounds 1-3 now play +400ms after the attack animation starts (they were firing instantly).
+Attack 4 (the laser, `moo_beam_stellar_converter_01.ogg`) stays at 0ms.
+Timings are adjustable in the combined Animation + Sound tester (test.html) and will be refined from its JSON export.
+
+## Volume level changes (if the doc tracks levels)
+- `defeat` (Enemy Defeated Chime): 1.00 → 0.70
+- `ui_click` (UI button click): 1.00 → 0.80
+- World Victory music no longer loops (plays once)
