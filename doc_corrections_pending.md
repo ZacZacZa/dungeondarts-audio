@@ -63,3 +63,25 @@ Timings are adjustable in the combined Animation + Sound tester (test.html) and 
 - `defeat` (Enemy Defeated Chime): 1.00 → 0.70
 - `ui_click` (UI button click): 1.00 → 0.80
 - World Victory music no longer loops (plays once)
+
+---
+
+# Session 15b additions (2026-12-11, evening) — also pending
+
+All timing offsets from the Animation + Sound tester export have been applied to the game
+(65 classes, including hero dart throws). The sheet does not track per-sound timing, so only
+the source-file changes below need sheet updates:
+
+| Monster | Role | Old source | New source |
+|---------|------|-----------|------------|
+| Dragon Lord | attack | `Golem attack.ogg` (was `m_dragonlord_atk`) | 3 timed swings: `Minifantasy_Dungeon_SFX/07_human_atk_sword_3.wav` (attacks 1+3), `07_human_atk_sword_1.wav` (attack 2) |
+| Night Borne | attack | single sound | 2 sounds: current + `Minifantasy_Dungeon_SFX/07_human_atk_sword_1.wav` |
+| Cerberus | attack | single sound | 2 sounds: current + `Minifantasy_Dungeon_SFX/07_human_atk_sword_1.wav` |
+| King of Hell | attack 4 (laser) | beam only | 2 sounds: `punch90_ogg/scifi/scifi_forcefield_zap_02.ogg` then the beam |
+| Mimic | intro (opening) | none | `chest_open` (TomMusic Chest Open 2 — same as loot chest) |
+| Sorcerer | intro (appear) | none | `punch90_ogg/magic/magic_summon_01.ogg` (NEW key `m_sorcerer_appear`) |
+| Archdemon | death | old source | `Classic Arcade SFX/Explosions/Explosion.wav` |
+| Dragon (W1) | attack | old source | `RPG_Essentials_Free/10_Battle_SFX/03_Claw_03.wav` |
+| Archer | attack | old source | `punch90_ogg/combat/combat_axe_hit_03.ogg` |
+| Cyclop | attack sound 2 | `body_hit_large_76.wav` (Deadly Kombat) | `punch90_ogg/moo/moo_beam_phasor_01.ogg` (same key `m_bodyhit_large`) |
+| Demon Slime | death | old source | `Deadly Kombat Free version/fire_punch_finisher_06.wav` |
