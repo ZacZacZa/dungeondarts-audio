@@ -330,10 +330,12 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 
 | Role | Key | Level | Source file | Author |
 |---|---|---|---|---|
-| Attack 1 | `m_cyclops_atk1` | 1.00 | creature_cyclops_attack_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 sound 1 | `m_cyclops_atk1` | 1.00 | creature_cyclops_attack_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 1 sound 2 (+900ms) | `m_bodyhit_76` | 1.00 | body_hit_large_76.wav | Daniel SoundsGood — Deadly Kombat |
 | Attack 2 sound 1 | `m_cyclops_atk2` | 1.00 | creature_cyclops_attack_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Attack 2 sound 2 (+850ms) | `m_bodyhit_large` | 1.00 | moo_beam_phasor_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Attack 3 (+50ms) | `m_cyclops_atk2` | 1.00 | creature_cyclops_attack_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 3 sound 1 (+50ms) | `m_cyclops_atk2` | 1.00 | creature_cyclops_attack_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Attack 3 sound 2 (+900ms) | `m_bodyhit_76` | 1.00 | body_hit_large_76.wav | Daniel SoundsGood — Deadly Kombat |
 | Hit | `m_cyclops_hit` | 1.00 | creature_cyclops_hurt_05.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_cyclops_dead` | 1.00 | creature_giant_death_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
