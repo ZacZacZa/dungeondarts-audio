@@ -84,5 +84,5 @@ the source-file changes below need sheet updates:
 | Archdemon | death | old source | `Classic Arcade SFX/Explosions/Explosion.wav` |
 | Dragon (W1) | attack | old source | `RPG_Essentials_Free/10_Battle_SFX/03_Claw_03.wav` |
 | Archer | attack | old source | `punch90_ogg/combat/combat_axe_hit_03.ogg` |
-| Cyclop | attack | 1 sound per attack | Attack 2 only gets a 2nd sound: `punch90_ogg/moo/moo_beam_phasor_01.ogg` (`m_bodyhit_large`); attacks 1+3 single sound |
+| Cyclop | attack | 1 sound per attack | All 3 attacks have 2 sounds: attacks 1+3 add `Deadly Kombat Free version/body_hit_large_76.wav` (key `m_bodyhit_76`), attack 2 adds `punch90_ogg/moo/moo_beam_phasor_01.ogg` (`m_bodyhit_large`) |
 | Demon Slime | death | old source | `Deadly Kombat Free version/fire_punch_finisher_06.wav` |
