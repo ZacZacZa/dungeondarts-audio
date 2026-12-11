@@ -628,7 +628,7 @@ All 45 enemies. `m_disappear` is the shared death sound for the 10 monsters that
 | Attack 4 | `m_koh_atk4` | 1.00 | moo_beam_stellar_converter_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Hit | `m_koh_hit` | 1.00 | creature_golem_hurt_02.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 | Death | `m_koh_dead` | 1.00 | creature_elem_earth_hurt_01.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
-| Special | `m_koh_special` | 1.00 | creature_demon_hurt_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
+| Special | `m_koh_special` | 1.00 | magic_portal_open_04.ogg | Nancy Sadkov — PUNCH90 (nancygold.itch.io) |
 
 ## Tile triggers
 
