@@ -1,0 +1,44 @@
+{
+  "_note": "Deployed volume levels, 2026-12-11. Any key not listed in sfx defaults to 1.0. Music effective = musicVol x music[key]; SFX effective = sfxVol x groupGain x sfx[key].",
+  "master": {
+    "musicVol": 0.3,
+    "sfxVol": 0.65
+  },
+  "groups": {
+    "enemy": 0.8,
+    "hero": 0.8
+  },
+  "music": {
+    "main_title": 0.74,
+    "world1": 0.7,
+    "world2": 0.83,
+    "world3": 0.8,
+    "world4": 0.81,
+    "boss": 0.9,
+    "world5": 0.95,
+    "campfire": 0.25,
+    "merchant": 0.8,
+    "curse": 0.6,
+    "victory": 0.8,
+    "game_over": 0.8,
+    "credits": 0.8
+  },
+  "sfx": {
+    "amb_w1": 0.05,
+    "amb_w2": 0.02,
+    "amb_w3": 0.05,
+    "amb_w4": 0.04,
+    "amb_w5": 0.2,
+    "bonfire": 0.07,
+    "m_gryphon_idle": 0.5,
+    "m_bat_idle": 0.22,
+    "m_flyingeye_idle": 0.13,
+    "m_koh_idle": 0.1,
+    "m_archdemon_idle": 0.22,
+    "m_archangel_idle": 0.4,
+    "m_archangelq_idle": 0.22,
+    "thunder_1": 0.9,
+    "thunder_2": 0.9,
+    "thunder_3": 0.9
+  }
+}
