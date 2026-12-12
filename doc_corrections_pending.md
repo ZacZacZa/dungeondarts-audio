@@ -105,3 +105,19 @@ No new sounds or manifest changes this session. Gameplay/UI improvements only:
 - **Dodge flash**: made larger (80px), brighter blue, with "DODGED!" text.
 - **Logo flash-in**: title logo fades in at 0.5s with a bright flash animation; music autoplay attempted then.
 - **High scores**: bigger fonts (32px top entry, 24px rest) and wider table (95% width).
+
+---
+
+# Session 16 continued (2026-12-12, afternoon) — no new audio keys
+
+Additional fixes applied this session (all gameplay/UI, no new audio):
+- Credits iOS crash: scroll animation range reduced (-40000px → -12000px), sprites skipped on mobile, enemy/artifact lists deduplicated and pre-filtered before DOM insertion
+- Credits replay crash (second win): fixed credIntroFade animation not restarting (animation='none' + reflow trick), stale IntersectionObserver now properly disconnected
+- Debug logger: window.onerror + scene-tracking in localStorage, iOS page-kill detection, fixed Copy button
+- HP bars aligned (align-items:flex-start on enemy bar wrapper)
+- Curse challenge numbers randomized (1–20)
+- Tile effect panel icons, power tooltip icons, shield label font size, gold font size
+- Artifact inventory: Combined Stats centered title + single row, scroll-to-top on open
+- Damage numbers: player-side left, enemy-side right
+- Difficulty Normal/Hard in Options (Normal = ×0.5 incoming damage)
+- ui_click level: 1.0 → 0.80 → 0.40 → 0.32 → 0.16 → 0.08 → 0.02
