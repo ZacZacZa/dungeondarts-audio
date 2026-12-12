@@ -86,3 +86,22 @@ the source-file changes below need sheet updates:
 | Archer | attack | old source | `punch90_ogg/combat/combat_axe_hit_03.ogg` |
 | Cyclop | attack | 1 sound per attack | All 3 attacks have 2 sounds: attacks 1+3 add `Deadly Kombat Free version/body_hit_large_76.wav` (key `m_bodyhit_76`), attack 2 adds `punch90_ogg/moo/moo_beam_phasor_01.ogg` (`m_bodyhit_large`) |
 | Demon Slime | death | old source | `Deadly Kombat Free version/fire_punch_finisher_06.wav` |
+
+---
+
+# Session 16 (2026-12-12) — no new audio keys
+
+No new sounds or manifest changes this session. Gameplay/UI improvements only:
+
+- **Sage's Scroll** artifact: behavior changed from "reveal all board tiles at fight start" to "+15 dart damage".
+  The `reveal_board` specialEffect removed; artifact now increments `dartBonus` by 15.
+- **Difficulty setting**: "Normal" (enemy damage ×0.5) and "Hard" (unchanged) added to Options menu.
+  Stored in localStorage `ddDifficulty`, default is "hard".
+- **Tile Effects panel**: redesigned to full-screen overlay with bigger fonts (22px chips, 38px title).
+- **King of Hell info**: the `?` button now correctly lists all his powers instead of "No special tile effects."
+- **Health bar shield**: shield HP now shows proportionally even at full HP (bar scales HP+shield together).
+- **Artifact inventory**: combined stats summary at top (Damage/Dodge/Life/Shield).
+- **Damage numbers**: red floating number appears on-screen when player takes damage (like combo flash).
+- **Dodge flash**: made larger (80px), brighter blue, with "DODGED!" text.
+- **Logo flash-in**: title logo fades in at 0.5s with a bright flash animation; music autoplay attempted then.
+- **High scores**: bigger fonts (32px top entry, 24px rest) and wider table (95% width).
