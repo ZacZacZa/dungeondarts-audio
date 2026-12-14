@@ -194,3 +194,44 @@ Effect description strings updated to match.
 - Normal: unchanged (enemy incoming damage ×0.5)
 - Hard: unchanged (default)
 - renderDiffButtons handles 3 buttons; optDiffEasy button added to Options HTML
+
+---
+
+# Session 17 continued (2026-12-14, afternoon)
+
+## Demon Slime — animation frame reorder + sound timing update
+Custom frame sequence engine added to both index.html and test.html:
+- New `attackFrameSeq` / `deadFrameSeq` arrays on CLASS_ANIMS config
+- `playAnim` and `playAnimation` resolve custom sequence before playing
+- `preloadFrames` accepts array (deduped) or count
+
+**DemonSlime attack** — new frame sequence: `[7,6,5,4,3,2,1]` (7 frames, reverse sweep)
+**DemonSlime death** — new frame sequence: `[1,16,17,18,19,20,21,22,2,3,4,5,6,7,8,9,10,11]` (18 frames)
+
+**DemonSlime sound timing** (from tester export 2026-12-14T17:29:14Z):
+- `m_demonslime_atk` (attack): t=50ms → t=300ms
+- `m_demonslime_dead` (death): t=-100ms → t=200ms
+
+## Frame Sequence Editor added to test.html
+- Opens automatically when Attack or Death animation is selected
+- Draggable sprite-preview tiles (HTML5 drag-and-drop reorder)
+- Left-click tile = frame +1, right-click = frame −1, ✕ = remove
+- Editable text field (comma-separated) with ✓ Apply
+- ▶ Play, ↺ Default, ⧉ Dup last buttons
+- Changes live-update CLASS_ANIMS so Export JSON captures them
+
+## Credits scene fixes
+- Background (EndTitle.jpeg) now visible: `background:''` now clears gradient
+  BEFORE setting backgroundImage (previous order wiped JPEG immediately)
+- Scroll speed: 300s → 180s (CSS), 240s → 150s (mobile JS)
+- Scroll range extended: −12000px → −16000px to accommodate taller content
+- Sprite rows: 3-per-row → 2-per-row, gap 40px → 80px, row margin 40px
+- End logo confirmed fixed-centered over scene (not inside scroll wrap)
+
+## Artifact Combined Stats
+- Crit % added: `⚡ Crit: X%` (shows 2% base + artifact bonuses)
+- Order: Damage | Crit | Dodge | Life | Shield
+
+## Crit system note (for sheet)
+Critical Hit base = 2%. Each crit artifact adds via artSum('crit').
+No audio key — purely visual (critFlashAnim at top:18% of screen).
