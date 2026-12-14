@@ -1,8 +1,14 @@
 # Sound Catalog Doc — Pending Corrections
 
-These corrections need to be applied to the Google Sheet
-(https://docs.google.com/spreadsheets/d/1irpppfcke55sxGfSCd0TNyf6UT9ThQjfdaElmebznMU)
-when write access is available. The game, manifest, and GitHub catalog are already correct.
+Google Sheet: https://docs.google.com/spreadsheets/d/1irpppfcke55sxGfSCd0TNyf6UT9ThQjfdaElmebznMU
+
+✅ ALL CORRECTIONS BELOW APPLIED 2026-12-14 (Session 17)
+- 5 cell corrections applied (G73, G82, G87, G138, G139)
+- 2 rows inserted (Flying Eye hit row 165, King of Hell special row 261)
+- Section header updated (row 263)
+- Headless Knight attack sound corrected (row 257)
+- "Artist / Pack" column I added with ARRAYFORMULA auto-detection
+- New "Artifacts" sheet added with all 142 artifacts and their powers
 
 ## Cell updates (no row insert needed)
 
