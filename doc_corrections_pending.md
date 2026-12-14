@@ -121,3 +121,70 @@ Additional fixes applied this session (all gameplay/UI, no new audio):
 - Damage numbers: player-side left, enemy-side right
 - Difficulty Normal/Hard in Options (Normal = ×0.5 incoming damage)
 - ui_click level: 1.0 → 0.80 → 0.40 → 0.32 → 0.16 → 0.08 → 0.02
+
+---
+
+# Session 17 (2026-12-14) — no new audio keys
+
+No new sounds or manifest changes this session. Gameplay/UI improvements only:
+
+## Credits iOS memory fix (mobile crash prevention)
+- Fight scene parallax layers (cbl1–5) and sprite boxes cleared before credits loads to free GPU textures
+- Game board state (board, boardEffects) nulled before building credits DOM
+- Background image (EndTitle.jpeg) delayed 1s after scene switch to prevent simultaneous memory spike
+- Victory.png intro logo delayed 400ms
+- All sprite images in credits now use `data-bg` lazy loading via IntersectionObserver (root: credits-wrap)
+  — sprites load only as they scroll into view, not all at once
+- Mobile JS scroll: replaced CSS `scrollUp` animation with `requestAnimationFrame` top-animation
+  — avoids the browser compositing all 12 000px content into a single GPU texture layer
+- End logo (DungeonDartTitle.png) loads at 85% scroll progress (timer on mobile, sentinel on desktop)
+- Victory assets preloaded during name-entry screen (while user types, before credits opens)
+- Credits DOM cleared on returnToMenu() to free memory on return
+
+## Critical Hit system
+- Base 2% crit chance for all players from game start
+- When crit triggers: +50 bonus damage only (no explicit gold, no gold_per_dmg inflation)
+- `⚡ CRITICAL HIT! +50` text flashes at top:18% of screen (above combo/dodge flash at 38%)
+- Uses `artSum('crit')` — new specialEffect type `{type:'crit', value:N}`
+
+## 20 new Critical Hit artifacts (IDs 123–142)
+All use new `{type:'crit', value:N}` specialEffect, compatible with artSum().
+
+**Common (12) — 1–3% crit:**
+- ID:123 Jagged Blade: +1% crit, +3 dmg (Weapon_05)
+- ID:124 Marrow Pick: +1% crit, first dart +4 bonus (Weapon_10)
+- ID:125 Rusty Flail: +2% crit (Weapon_13)
+- ID:126 Glass Dagger: +1% crit, +3g/fight (Misc_03)
+- ID:127 Cracked Mirror: +2% crit, heal 1HP/dart (Misc_05)
+- ID:128 Iron Brand: +2% crit, +2 dmg (Misc_07)
+- ID:129 Crow Token: +1% crit, 6% dodge attacks (Misc_13)
+- ID:130 Bone Ring: +2% crit, heal 1HP/dart (Accessory_03)
+- ID:131 Fang Necklace: +1% crit, +2 dmg (Accessory_17)
+- ID:132 Cracked Targe: +3% crit, +2 starting shield (Shield_13)
+- ID:133 Iron Pauldron: +2% crit, +3 starting shield (Shield_18)
+- ID:134 Scout's Plate: +3% crit, 6% dodge traps (Accessory_18)
+
+**Rare (6) — 3–5% crit:**
+- ID:135 Precision Blade: +3% crit, +5 dmg (Weapon_14)
+- ID:136 Eagle Eye: +5% crit (Weapon_16)
+- ID:137 Void Edge: +4% crit, 2 random numbers +12 bonus (Shield_21)
+- ID:138 Storm Rune: +4% crit, +6 dmg (Misc_21)
+- ID:139 Predator's Eye: +5% crit, +3 dmg (Misc_22)
+- ID:140 Blood Pendant: +4% crit, 10% dodge attacks (Accessory_19)
+
+**Legendary (2) — 10% crit:**
+- ID:141 Titan's Sigil: +10% crit, +10 dmg (Weapon_18)
+- ID:142 Void Crystal: +10% crit, heal 20HP on win (Misc_24)
+
+## Dodge reduction across all existing artifacts (−20%)
+All `{type:'dodge'}` and `{type:'trap_dodge'}` specialEffect values reduced by 20%:
+25%→20%, 20%→16%, 15%→12%, 10%→8%, 8%→6%, 5%→4%
+Effect description strings updated to match.
+23 artifacts affected across Shields, Armor, Accessory, Misc sections.
+
+## New Easy difficulty
+- Three difficulties now: Easy / Normal / Hard
+- Easy: enemy HP ×0.75 at fight start + player gets flat +15 dmg per dart
+- Normal: unchanged (enemy incoming damage ×0.5)
+- Hard: unchanged (default)
+- renderDiffButtons handles 3 buttons; optDiffEasy button added to Options HTML
